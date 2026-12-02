@@ -102,5 +102,4 @@ LLM routing (Table 4): the tracking committee is the best NeuralBandit variant u
 | `final_work/` | an earlier offline study of cost-aware exploration for routing (reported as a negative result in Section 7.3 of the paper); its code is also needed to build the routing streams |
 | `demo.py`, `neuralbandit_plus/` | single-question demo of that earlier router |
 
-## AI assistance
-This project was prepared with AI assistance, as stated in the paper's acknowledgments: ChatGPT/Codex for the earlier stages under `original/` and `final_work/`, and Claude (Fable 5.2 and Opus 5.5) for the diagnosis, experiments and manuscript under `study/` and `paper/`. The author ran and checked the core experiments and is responsible for the work.
+
